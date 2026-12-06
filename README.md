@@ -62,8 +62,8 @@ R (≥ 4.1) with `readxl`, `dplyr`, `tidyr`, `ggplot2`, `broom`, `scales`.
 
 ## Citation
 
-If you use this code, please cite the associated manuscript (details to be added
-on publication) and this repository.
+If you use this code, please cite the associated manuscript and this repository.
+Kamuhanda S, Nalwoga R, Kakande R, Jjuuko GW, Keshara S, et al. (2026) Knowledge, attitudes, and practices regarding deworming of school-aged children among caregivers in urban slums of Kampala, Uganda: A community-based cross-sectional study. PLOS Neglected Tropical Diseases 20(11): e0014913. https://doi.org/10.1371/journal.pntd.0014913
 
 ## Author
 
